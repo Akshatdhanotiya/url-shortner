@@ -9,8 +9,8 @@ async function handleGenerateShortUrl(req, res) {
         redirectId : body.url,
         veiwHistory: [] ,
     });
-
-    return res.json({id : shortId});    
+   return res.render("home",{id: shortId,});
+    //return res.json({id : shortId});   //jab ui nhi render karna tha or postman se test karna tha jab ka y hai  
 }
 
 async function handleAnalysis(req,res){
